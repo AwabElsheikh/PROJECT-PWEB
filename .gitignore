@@ -1,0 +1,11 @@
+application/config/database.php
+application/config/config.php
+assets/upload/*
+!assets/upload/menu/
+!assets/upload/gallery/
+!assets/upload/index.html
+system/
+user_guide/
+*.log
+.DS_Store
+Thumbs.db

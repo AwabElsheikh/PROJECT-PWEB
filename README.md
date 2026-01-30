@@ -40,7 +40,16 @@ A comprehensive web-based Point of Sale (POS) system designed for cafe managemen
    - Access via `http://localhost/cafe/cafe_pos`.
 
 ## 📸 Screenshots
-*(Add screenshots here to showcase the UI)*
+
+### User Interface
+| Landing Page | Menu Page | Best Sellers |
+| :---: | :---: | :---: |
+| ![Landing Page](assets/screenshots/landing_page.png) | ![Menu Page](assets/screenshots/menu_page.png) | ![Best Sellers](assets/screenshots/best_sellers.png) |
+
+### Admin Dashboard
+| Analytics Overview | Menu Management |
+| :---: | :---: |
+| ![Admin Analytics](assets/screenshots/admin_analytics.png) | ![Admin Menu](assets/screenshots/admin_menu.png) |
 
 ## 📄 License
 This project is for educational purposes.

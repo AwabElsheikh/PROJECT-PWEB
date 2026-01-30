@@ -47,9 +47,9 @@ A comprehensive web-based Point of Sale (POS) system designed for cafe managemen
 | ![Landing Page](assets/screenshots/landing_page.png) | ![Menu Page](assets/screenshots/menu_page.png) | ![Best Sellers](assets/screenshots/best_sellers.png) |
 
 ### Admin Dashboard
-| Analytics Overview | Menu Management |
-| :---: | :---: |
-| ![Admin Analytics](assets/screenshots/admin_analytics.png) | ![Admin Menu](assets/screenshots/admin_menu.png) |
+| Analytics Overview | Menu Management | Gallery Management |
+| :---: | :---: | :---: |
+| ![Admin Analytics](assets/screenshots/admin_analytics.png) | ![Admin Menu](assets/screenshots/admin_menu.png) | ![Admin Gallery](assets/screenshots/admin_gallery.png) |
 
 ## 📄 License
 This project is for educational purposes.
